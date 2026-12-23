@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-label="Skyzers, username GitHub Keiizers">
+  <rect width="600" height="420" rx="20" fill="#120b22"/>
+  <path d="M250 420 C330 340 300 280 420 180 C405 270 480 275 450 350 C520 310 530 250 515 210 C610 290 580 370 540 420 Z" fill="#3b1d6e"/>
+  <path d="M370 420 C420 385 410 345 465 290 C465 340 520 345 500 390 C530 375 545 355 545 335 C580 370 565 400 545 420 Z" fill="#7c3aed"/>
+  <rect x="48" y="66" width="72" height="8" fill="#b794f6"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="44" y="186" font-size="108" font-weight="800" fill="#ffffff">Skyzers</text>
+    <text x="48" y="248" font-size="38" fill="#c9bfe0">@Keiizers · he/him</text>
+  </g>
+</svg>
